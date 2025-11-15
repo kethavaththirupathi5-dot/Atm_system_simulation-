@@ -1,0 +1,31 @@
+## 📸 Sample Output
+
+```
+
+Hello, how would you like to proceed?
+
+1. Create pin
+2. Deposit
+3. Withdraw
+4. Check balance
+5. Exit
+   1
+   Set your new PIN: 1234
+   PIN set successfully!
+
+2
+Enter your PIN: 1234
+Enter amount to deposit: 1000
+Deposit successful!
+
+3
+Enter your PIN: 1234
+Enter amount to withdraw: 500
+Withdrawal successful!
+
+4
+Enter your PIN: 1234
+Your balance is: ₹500
+
+5
+Bye!
